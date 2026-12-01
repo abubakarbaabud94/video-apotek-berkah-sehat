@@ -1,0 +1,25 @@
+# NASKAH VO (untuk Supertonic 3) — ep11-batas-pakai-setelah-dibuka
+# Topik: Obat sudah dibuka, tahan sampai kapan?
+# ±111 kata. Tayang: Senin 7 Des 2026, 18.00 WIB. Klaim medis perlu dicek APJ sebelum tayang.
+# Teks thumbnail: BELUM EXPIRED / BELUM TENTU AMAN
+
+Tanggal kedaluwarsanya masih tahun depan. Berarti tetes mata yang sudah lama dibuka masih aman? Belum tentu. <breath>
+Tanggal kedaluwarsa berlaku selama kemasan belum dibuka. Setelah dibuka, ada batas pakai sendiri, yang lebih pendek. <breath>
+Contohnya, tetes mata botol dan salep mata umumnya paling lama dua puluh delapan hari. Tetes mata sekali pakai jauh lebih singkat, cek petunjuknya. <breath>
+Sirup antibiotik kering yang sudah dicampur air, umumnya hanya tujuh hari. <breath>
+Produk bisa berbeda, jadi ikuti petunjuk di kemasan atau kata apoteker. <breath>
+Tips mudah: tulis tanggal dibuka di botolnya. Kalau warna, bau, atau bentuknya berubah, jangan dipakai. <breath>
+Punya obat lama di rumah? Tanyakan dulu ke apoteker kami di Apotek Berkah Sehat Kudus.
+Konsultasi dulu, baru pakai.
+
+# ---- RENCANA ADEGAN (render14.py) ----
+# s1 Hook: botol tetes mata berdebu + kalender
+# s2 Segel tertutup vs terbuka: ED vs BATAS PAKAI
+# s3 Angka 28 HARI di botol tetes dan salep mata
+# s4 Botol sirup kering + 7 HARI
+# s5 Chip CEK KEMASAN
+# s6 Spidol menulis tanggal di botol
+# s7 Apotek + CTA
+#
+# Sumber:
+# - Kemenkes, beyond use date (sumber dibuka): https://keslan.kemkes.go.id/view_artikel/3101/apa-itu-beyond-use-date

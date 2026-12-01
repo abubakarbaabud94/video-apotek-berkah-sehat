@@ -1,0 +1,25 @@
+# NASKAH VO (untuk Supertonic 3) — ep10-lupa-minum-obat
+# Topik: Lupa minum obat, harus bagaimana?
+# ±103 kata. Tayang: Minggu 6 Des 2026, 18.00 WIB. Klaim medis perlu dicek APJ sebelum tayang.
+# Teks thumbnail: LUPA MINUM OBAT? / JANGAN DIDOBEL
+
+Waduh, jam minum obat sudah lewat. Diminum dua sekaligus saja? Jangan. <breath>
+Aturan pertama: jangan menggandakan dosis untuk mengganti yang terlupa, kecuali disuruh dokter. <breath>
+Cek dulu brosur di dalam kemasan. Biasanya ada petunjuk kalau dosis terlewat. <breath>
+Aturannya bisa berbeda. Tergantung jenis obat, berapa kali sehari diminum, dan sudah terlambat berapa lama. <breath>
+Obat tertentu butuh saran khusus, misalnya insulin, obat pengencer darah, obat kejang, dan pil KB. Jangan menebak, langsung tanya. <breath>
+Biar tidak lupa lagi, pasang alarm di HP, pakai kotak obat harian, atau minum bersamaan dengan kebiasaan rutin. <breath>
+Terlanjur lupa dan bingung? Hubungi apoteker kami di Apotek Berkah Sehat Kudus.
+Konsultasi dulu, baru minum.
+
+# ---- RENCANA ADEGAN (render13.py) ----
+# s1 Hook: jam dinding + Raka panik
+# s2 Dua tablet disilang, JANGAN DOBEL
+# s3 Brosur dibuka
+# s4 Tiga kartu: JENIS, FREKUENSI, TERLAMBAT
+# s5 Empat ikon obat khusus + TANYA
+# s6 Alarm HP, kotak obat harian
+# s7 Apotek + CTA
+#
+# Sumber:
+# - NHS Specialist Pharmacy Service, dosis terlewat (sumber dibuka): https://www.sps.nhs.uk/articles/what-should-people-do-if-they-miss-a-dose-of-their-medicine/

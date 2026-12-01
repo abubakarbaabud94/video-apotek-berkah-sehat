@@ -1,0 +1,25 @@
+# NASKAH VO (untuk Supertonic 3) — ep12-buang-obat-benar
+# Topik: Buang obat sisa dengan benar
+# ±106 kata. Tayang: Selasa 8 Des 2026, 18.00 WIB. Klaim medis perlu dicek APJ sebelum tayang.
+# Teks thumbnail: OBAT LAMA / JANGAN LANGSUNG DIBUANG
+
+Obat rusak atau kedaluwarsa langsung dilempar ke tempat sampah? Bisa dipungut orang, lalu disalahgunakan. <breath>
+Paling aman, kembalikan ke apotek, klinik, atau puskesmas yang menerima, supaya dimusnahkan dengan benar. <breath>
+Kalau harus dibuang di rumah, lakukan begini. Untuk tablet dan kapsul, keluarkan dari kemasan, campur dengan tanah atau ampas kopi, tutup rapat dalam plastik, baru buang. <breath>
+Obat sirup, encerkan, tuang ke saluran pembuangan, lalu rusak botolnya. <breath>
+Salep dan krim, gunting tubenya, buang terpisah dari tutupnya. <breath>
+Lepas semua label, dan gunting atau sobek kotak serta bungkusnya. <breath>
+Obat semprot, inhaler, atau jarum suntik punya cara khusus. Tanyakan dulu ke apoteker kami di Apotek Berkah Sehat Kudus.
+Bijak pakai, bijak buang.
+
+# ---- RENCANA ADEGAN (render15.py) ----
+# s1 Hook: obat melayang ke tong sampah, sosok memungut
+# s2 Panah ke apotek/puskesmas
+# s3 Tablet + ampas kopi + plastik zip
+# s4 Sirup diencerkan lalu botol dirusak
+# s5 Tube digunting
+# s6 Label dilepas, kotak disobek
+# s7 Inhaler + jarum: TANYA, lalu CTA
+#
+# Sumber:
+# - Kemenkes, pemusnahan obat di rumah tangga (sumber dibuka): https://keslan.kemkes.go.id/view_artikel/1972/cara-pemusnahan-obat-yang-rusakkadaluwarsa-di-rumah-tangga

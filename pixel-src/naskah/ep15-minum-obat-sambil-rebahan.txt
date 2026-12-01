@@ -1,0 +1,26 @@
+# NASKAH VO (untuk Supertonic 3) — ep15-minum-obat-sambil-rebahan
+# Topik: Minum obat sambil rebahan: boleh?
+# ±107 kata. Tayang: Jumat 11 Des 2026, 18.00 WIB. Klaim medis perlu dicek APJ sebelum tayang.
+# Teks thumbnail: MINUM OBAT / SAMBIL REBAHAN?
+
+Sudah rebahan, malas bangun, obat ditelan pakai seteguk air. Pernah begitu? <breath>
+Hati-hati. Sebagian obat bisa melukai kerongkongan kalau diminum tanpa cukup air. <breath>
+Misalnya, antibiotik tertentu seperti doksisiklin, obat tulang, tablet kalium, dan vitamin C. <breath>
+Keluhannya bisa berupa nyeri saat menelan, rasa panas di dada, atau sakit tenggorokan. <breath>
+Jadi, minum obat dalam posisi duduk tegak atau berdiri, dengan air yang cukup. Jangan langsung berbaring. <breath>
+Beberapa obat punya aturan khusus berapa lama harus tetap tegak. Ikuti petunjuknya, atau tanyakan. <breath>
+Sulit menelan, nyeri terus, atau muntah darah? Segera periksa ke dokter. <breath>
+Mau tahu cara minum obatmu yang benar? Tanya apoteker kami di Apotek Berkah Sehat Kudus.
+Duduk dulu, baru minum.
+
+# ---- RENCANA ADEGAN (render18.py) ----
+# s1 Hook: Raka rebahan di kasur dengan obat
+# s2 Ikon kerongkongan merah
+# s3 Empat ikon obat
+# s4 Chip keluhan
+# s5 Raka duduk tegak + gelas penuh, centang
+# s6 Jam + CEK ATURAN
+# s7 Dokter, lalu apotek + CTA
+#
+# Sumber:
+# - MedlinePlus, esofagitis (sumber dibuka): https://medlineplus.gov/ency/article/001153.htm

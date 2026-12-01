@@ -1,0 +1,26 @@
+# NASKAH VO (untuk Supertonic 3) — ep16-obat-saat-liburan
+# Topik: Mau liburan akhir tahun? Siapkan obatmu
+# ±95 kata. Tayang: Sabtu 12 Des 2026, 18.00 WIB. Klaim medis perlu dicek APJ sebelum tayang.
+# Teks thumbnail: MAU LIBURAN? / OBAT JANGAN KETINGGALAN
+
+Tiket sudah, koper sudah. Obat rutinmu sudah? <breath>
+Bawa obat secukupnya untuk selama perjalanan, ditambah cadangan kalau jadwal pulang molor. <breath>
+Simpan dalam kemasan asli yang ada labelnya, supaya tidak tertukar. <breath>
+Taruh di tas yang kamu bawa sendiri, jangan di koper bagasi. Kalau bagasi terlambat, obatmu tetap aman. <breath>
+Bawa salinan resep, lengkap dengan nama generik obatnya. Ke luar negeri? Cek dulu aturan negara tujuan. <breath>
+Jangan biarkan obat tertinggal di mobil yang panas. <breath>
+Tambahkan perlengkapan dasar: obat demam, oralit, plester, dan antiseptik. <breath>
+Siapkan bekal obat liburanmu bersama apoteker kami di Apotek Berkah Sehat Kudus.
+Liburan tenang, obat terjaga.
+
+# ---- RENCANA ADEGAN (render19.py) ----
+# s1 Hook: koper + tiket, kotak obat tertinggal
+# s2 Kalender perjalanan + CADANGAN
+# s3 Kemasan asli berlabel
+# s4 Tas jinjing centang, bagasi silang
+# s5 Kertas resep + pesawat
+# s6 Mobil + matahari, silang
+# s7 Kotak P3K, lalu CTA
+#
+# Sumber:
+# - CDC, bepergian membawa obat (sumber dibuka): https://wwwnc.cdc.gov/travel/page/travel-abroad-with-medicine

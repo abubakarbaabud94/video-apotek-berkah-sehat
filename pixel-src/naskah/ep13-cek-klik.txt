@@ -1,0 +1,27 @@
+# NASKAH VO (untuk Supertonic 3) — ep13-cek-klik
+# Topik: Sebelum beli obat: Cek KLIK
+# ±99 kata. Tayang: Rabu 9 Des 2026, 18.00 WIB. Klaim medis perlu dicek APJ sebelum tayang.
+# Teks thumbnail: BELI OBAT ONLINE? / CEK KLIK DULU
+
+Lihat obat murah di toko online, langsung masuk keranjang? Eits, cek KLIK dulu. <breath>
+K, kemasan. Pastikan utuh, tidak penyok, tidak sobek, dan segelnya masih ada. <breath>
+L, label. Baca nama obat, kandungan, aturan pakai, dan peringatannya. <breath>
+I, izin edar. Cocokkan nomornya di aplikasi BPOM Mobile atau situs cek BPOM. Nama dan produknya harus sesuai. <breath>
+K, kedaluwarsa. Jangan beli yang sudah lewat tanggalnya. <breath>
+Tidak terdaftar, atau datanya beda dengan kemasan? Jangan dikonsumsi. <breath>
+Dan beli obat di tempat resmi, supaya jelas asalnya, dan ada apoteker yang bisa ditanya. <breath>
+Mau pastikan obatmu aman? Mampir ke Apotek Berkah Sehat Kudus.
+Cek dulu, baru beli.
+
+# ---- RENCANA ADEGAN (render16.py) ----
+# s1 Hook: HP dengan keranjang belanja
+# s2 Huruf K besar + kemasan utuh/rusak
+# s3 Huruf L + label diperbesar
+# s4 Huruf I + layar pencarian cek BPOM
+# s5 Huruf K + kalender
+# s6 Stempel JANGAN DIKONSUMSI
+# s7 Apotek + CTA
+#
+# Sumber:
+# - BPOM, Cek KLIK (sumber dibuka): https://www.pom.go.id/berita/konsumen-cerdas-melalui-cek-klik-kemasan-label-izin-edar-dan-kedaluarsa
+# - BPOM, siaran pers BKO Maret 2026: situs cekbpom (sumber dibuka): https://www.pom.go.id/siaran-pers/bpom-temukan-22-obat-bahan-alam-mengandung-bahan-kimia-obat-periode-maret-2026

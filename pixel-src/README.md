@@ -13,8 +13,21 @@ Video edukasi obat format TikTok 1080×1920, 30 fps, gaya pixel art. Semua visua
 | 5 | Cara minum obat | `pixel-ep05-cara-minum-obat.mp4` | `render7.py` | `audio7.py` | `vo/vo_minum.wav` | `words/words_minum.json` |
 | 6 | Jangan campur obat | `pixel-ep06-jangan-campur-obat.mp4` | `render8.py` | `audio8.py` | `vo/vo_campur.wav` | `words/words_campur.json` |
 | 7 | Efek samping obat | `pixel-ep07-efek-samping-obat.mp4` | `render9.py` | `audio9.py` | `vo/vo_efek.wav` | `words/words_efek.json` |
+| 8 | Demam di musim hujan | `pixel-ep08-demam-musim-hujan.mp4` | `render10.py` | `audio10.py` | `vo/vo_demam.wav` | `words/words_demam.json` |
+| 9 | Takaran obat anak | `pixel-ep09-takaran-obat-anak.mp4` | `render11.py` | `audio11.py` | `vo/vo_takar.wav` | `words/words_takar.json` |
+| 10 | Lupa minum obat | `pixel-ep10-lupa-minum-obat.mp4` | `render13.py` | `audio13.py` | `vo/vo_lupa.wav` | `words/words_lupa.json` |
+| 11 | Batas pakai obat dibuka | `pixel-ep11-batas-pakai-obat.mp4` | `render14.py` | `mkmix.py 14` | `vo/vo_batas.wav` | `words/words_batas.json` |
+| 12 | Buang obat | `pixel-ep12-buang-obat.mp4` | `render15.py` | `mkmix.py 15` | `vo/vo_buang.wav` | `words/words_buang.json` |
+| 13 | Cek KLIK | `pixel-ep13-cek-klik.mp4` | `render16.py` | `mkmix.py 16` | `vo/vo_klik.wav` | `words/words_klik.json` |
+| 14 | Jamu cespleng | `pixel-ep14-jamu-cespleng.mp4` | `render17.py` | `mkmix.py 17` | `vo/vo_jamu.wav` | `words/words_jamu.json` |
+| 15 | Minum obat rebahan | `pixel-ep15-minum-obat-rebahan.mp4` | `render18.py` | `mkmix.py 18` | `vo/vo_rebah.wav` | `words/words_rebah.json` |
+| 16 | Obat saat liburan | `pixel-ep16-obat-saat-liburan.mp4` | `render19.py` | `mkmix.py 19` | `vo/vo_libur.wav` | `words/words_libur.json` |
 
 `render2.py` adalah engine inti: palet, sprite, kamera, lighting, kartu/teks HUD, transisi wipe, CTA. Episode berikutnya mengimpor episode sebelumnya, misalnya `render9` → `render8` → `render7` → `render6` → `render5` → `render4` → `render2`. Jadi jangan hapus file lama.
+
+EP08 ke atas memakai `eplib.py` (helper, sprite, encode `h264_qsv`, thumbnail) dan `audiolib.py`; render sekaligus dengan `bash render_batch.sh <nomor renderNN>`. Nomor `renderNN` tidak sama dengan nomor episode. Tiap video punya thumbnail `-cover.jpg`.
+
+Video `bpo-part01` s.d. `bpo-part27` dihapus dari repo ini pada 1 Des 2026 (sudah tayang) agar situs Pages tetap di bawah 1 GB. Salinannya ada di folder lokal `Seri Bijak Pakai Obat` dan di riwayat git.
 
 ## Alur kerja per episode
 

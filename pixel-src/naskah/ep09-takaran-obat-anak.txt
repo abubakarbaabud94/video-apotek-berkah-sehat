@@ -1,0 +1,25 @@
+# NASKAH VO (untuk Supertonic 3) — ep09-takaran-obat-anak
+# Topik: Obat sirup anak: jangan pakai sendok makan
+# ±108 kata. Tayang: Sabtu 5 Des 2026, 18.00 WIB. Klaim medis perlu dicek APJ sebelum tayang.
+# Teks thumbnail: SENDOK MAKAN? / BUKAN TAKARAN OBAT
+
+Obat sirup anak ditakar pakai sendok makan di dapur. Praktis, tapi bisa salah dosis. <breath>
+Ukuran sendok di rumah berbeda-beda. Bisa kurang, bisa juga kelebihan. <breath>
+Pakai alat takar yang ada di dalam kemasan: sendok takar, gelas takar, pipet, atau spuit oral. Kalau tidak ada, minta ke apoteker. <breath>
+Baca angkanya dalam mililiter. Hati-hati, nol koma lima mililiter berbeda jauh dengan lima mililiter. <breath>
+Lihat garis takaran sejajar dengan mata, di tempat yang terang. <breath>
+Dosis anak biasanya mengikuti berat badan dan usia. Jangan disamakan dengan dosis kakaknya, dan jangan ditambah supaya cepat sembuh. <breath>
+Ragu soal takaran si kecil? Bawa obatnya, tanya apoteker kami di Apotek Berkah Sehat Kudus.
+Konsultasi dulu, baru minum.
+
+# ---- RENCANA ADEGAN (render11.py) ----
+# s1 Hook: ibu menuang sirup ke sendok makan di dapur
+# s2 Tiga sendok beda ukuran + tanda tanya
+# s3 Deretan alat takar dengan centang
+# s4 0,5 mL vs 5 mL berdampingan
+# s5 Mata sejajar garis takar
+# s6 Dua anak beda tinggi, label BEDA DOSIS
+# s7 Apotek + CTA
+#
+# Sumber:
+# - AAP HealthyChildren, obat cair (sumber dibuka): https://www.healthychildren.org/English/safety-prevention/at-home/medication-safety/Pages/Using-Liquid-Medicines.aspx

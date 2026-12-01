@@ -1,0 +1,24 @@
+# NASKAH VO (untuk Supertonic 3) — ep08-demam-berdarah-obat-demam
+# Topik: Demam di musim hujan: jangan asal pilih obat
+# ±106 kata. Tayang: Jumat 4 Des 2026, 18.00 WIB. Klaim medis perlu dicek APJ sebelum tayang.
+# Teks thumbnail: DEMAM MUSIM HUJAN? / JANGAN ASAL OBAT
+
+Musim hujan, tiba-tiba demam tinggi. Langsung minum obat pereda nyeri apa saja? Tunggu dulu. <breath>
+Demam bisa karena banyak hal, salah satunya demam berdarah. Kalau dicurigai demam berdarah, hindari aspirin dan ibuprofen, karena bisa menambah risiko perdarahan. <breath>
+Untuk menurunkan demam, pilih parasetamol, sesuai petunjuk kemasan. Cukupi minum, lalu periksakan diri. <breath>
+Waspada tanda bahaya: nyeri perut hebat, muntah terus, gusi atau hidung berdarah, muntah atau buang air besar berdarah, dan badan sangat lemas atau gelisah. <breath>
+Tanda ini sering muncul justru saat demam mulai turun. Jangan merasa sudah sembuh. Segera ke rumah sakit. <breath>
+Bingung memilih obat demam? Tanya apoteker kami di Apotek Berkah Sehat Kudus.
+Konsultasi dulu, baru minum.
+
+# ---- RENCANA ADEGAN (render10.py) ----
+# s1 Hook: hujan di jendela, Raka demam pegang termometer
+# s2 Nyamuk + chip ASPIRIN dan IBUPROFEN disilang merah
+# s3 Chip PARASETAMOL centang + gelas air
+# s4 Daftar 5 tanda bahaya
+# s5 Termometer turun + stempel JUSTRU WASPADA, panah ke RS
+# s6 Apotek, TANYA APOTEKER
+# s7 CTA
+#
+# Sumber:
+# - CDC, penanganan dengue (sumber dibuka): https://www.cdc.gov/dengue/treatment/index.html

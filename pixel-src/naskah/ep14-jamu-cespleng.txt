@@ -1,0 +1,25 @@
+# NASKAH VO (untuk Supertonic 3) — ep14-jamu-cespleng
+# Topik: Jamu pegal linu cespleng? Waspada obat kimia
+# ±104 kata. Tayang: Kamis 10 Des 2026, 18.00 WIB. Klaim medis perlu dicek APJ sebelum tayang.
+# Teks thumbnail: JAMU LANGSUNG CESPLENG? / CURIGAI
+
+Minum jamu pegal linu, nyerinya langsung hilang. Hebat? Justru patut dicurigai. <breath>
+BPOM berulang kali menemukan produk herbal yang dicampuri bahan kimia obat, tanpa ditulis di kemasan. <breath>
+Pada produk pegal linu, misalnya, pernah ditemukan deksametason, prednisolon, dan obat antinyeri. <breath>
+Kalau diminum tanpa pengawasan, bisa merusak ginjal, menyebabkan perdarahan lambung, dan wajah jadi bulat membengkak. <breath>
+Ciri yang patut diwaspadai: efeknya terlalu cepat, klaimnya menyembuhkan segala, dan izin edarnya tidak jelas. Selalu cek KLIK. <breath>
+Sudah lama minum jamu seperti itu? Jangan panik, dan jangan asal berhenti. Konsultasikan dulu ke dokter. <breath>
+Bawa kemasannya ke apoteker kami di Apotek Berkah Sehat Kudus.
+Sehat itu butuh bukti, bukan cuma cepat.
+
+# ---- RENCANA ADEGAN (render17.py) ----
+# s1 Hook: Raka tersenyum, lalu tanda tanya merah
+# s2 Botol jamu dibuka, tablet tersembunyi
+# s3 Tiga chip nama bahan
+# s4 Ikon ginjal, lambung, wajah bulat
+# s5 Daftar ciri + chip CEK KLIK
+# s6 Dokter + JANGAN ASAL STOP
+# s7 Apotek + CTA
+#
+# Sumber:
+# - BPOM, siaran pers BKO Maret 2026 (sumber dibuka): https://www.pom.go.id/siaran-pers/bpom-temukan-22-obat-bahan-alam-mengandung-bahan-kimia-obat-periode-maret-2026
